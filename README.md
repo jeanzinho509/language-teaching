@@ -151,7 +151,8 @@ language-teaching/
 - Defina o tipo de aula, preço e ofertas de trial
 - Clique em "Salvar"
 
-## 📸 Screenshots
+## <img width="1169" height="568" alt="image" src="https://github.com/user-attachments/assets/2fdd4785-4ae3-4bcf-94e7-37b8489a97fb" />
+
 
 ### Dashboard Principal
 Visualize todas suas turmas em um painel intuitivo com acesso rápido a informações importantes.
@@ -250,7 +251,7 @@ Este projeto está licenciado sob a MIT License - veja o arquivo [LICENSE](LICEN
 
 **Jean Zinho**
 - GitHub: [@jeanzinho509](https://github.com/jeanzinho509)
-- Email: [seu-email@exemplo.com](mailto:seu-email@exemplo.com)
+- Email: [jean.dev.com@gmail.com](jean.dev.com@gmail.com)
 
 ## 🙏 Agradecimentos
 
