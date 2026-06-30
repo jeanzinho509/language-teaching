@@ -1,0 +1,74 @@
+{
+  "name": "language-teaching",
+  "version": "1.0.0",
+  "description": "Web app completo para gerenciar aulas de idiomas, turmas, alunos, horários e preços",
+  "private": true,
+  "homepage": "https://github.com/jeanzinho509/language-teaching",
+  "author": {
+    "name": "Jean Zinho",
+    "email": "seu-email@exemplo.com",
+    "url": "https://github.com/jeanzinho509"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeanzinho509/language-teaching.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jeanzinho509/language-teaching/issues"
+  },
+  "keywords": [
+    "language-teaching",
+    "app",
+    "react",
+    "education",
+    "idiomas",
+    "aulas",
+    "gestão",
+    "professor",
+    "turmas",
+    "alunos",
+    "preços"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "lucide-react": "^0.263.1",
+    "react-scripts": "5.0.1",
+    "web-vitals": "^2.1.4"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^5.16.5",
+    "@testing-library/react": "^13.4.0",
+    "@testing-library/user-event": "^13.5.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "serve": "serve -s build"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}
